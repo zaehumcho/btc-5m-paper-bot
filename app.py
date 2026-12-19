@@ -26,7 +26,7 @@ if "last_market" not in st.session_state:
 
 @st.cache_data(ttl=10)
 def get_btc():
-    url = "https://api.binance.com/api/v3/klines"
+    url = "https://api.binance.us/api/v3/klines"
     response = requests.get(
         url,
         params={
